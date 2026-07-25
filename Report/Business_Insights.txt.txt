@@ -1,0 +1,11 @@
+# Business Insights
+
+• Total transaction value is concentrated among a few merchants.
+
+• Fraud transactions are a very small portion of total transactions.
+
+• Some categories experience higher fraud counts.
+
+• Customer spending varies across states and cities.
+
+• Monthly transaction trends indicate changing spending behavior.

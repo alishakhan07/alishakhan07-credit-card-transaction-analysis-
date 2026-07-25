@@ -1,0 +1,3 @@
+Conclusion
+
+This project demonstrates the complete data analysis process using Python. The dataset was cleaned, transformed, and analyzed to identify customer spending patterns, merchant performance, regional trends, and fraud transactions. The visualizations provide meaningful insights that support data-driven decision-making.
